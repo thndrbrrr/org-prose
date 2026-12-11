@@ -4,6 +4,8 @@
 
 `org-prose` is a minor mode for writing prose in Org. Entry bodies are set in a serif font, every paragraph is indented like a book's, and quotes are typed curly. A preview shows the text enlarged and justified on a narrow page, so it reads as if it were typeset.
 
+<img width="1024" height="768" alt="org-prose" src="https://github.com/user-attachments/assets/6679111e-6aff-4f4e-95bc-994400f5bb28" />
+
 Headings, keywords, tables and other markup keep their regular font. Entries tagged `noprose`, such as notes, keep it for their body too. A document that is mostly not prose can turn that around and tag only its prose entries `prose`.
 
 > [!NOTE]
